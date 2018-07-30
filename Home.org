@@ -1,0 +1,13 @@
+#-STARTUP: hidestars contens
+* Hi, there!
+Welcome to the hithere wiki!
+** About this
+** Why this, like that
+** How, what, when
+*** Requirements
+*** Stakeholders
+**** Us
+**** Yous
+**** Themens
+*** Updates
+*** Processes
