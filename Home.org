@@ -1,4 +1,11 @@
-#-STARTUP: hidestars contens
+# COMMENT @disttag@ -*- mode: org; -*-
+#+TITLE: Hi, there. A package that says: 'Hi, there...'
+#+STARTUP: content hidestars
+Copyright © 2018 Gunter Liszewski <gunter.liszewski@gmail.com>
+
+  Copying and distribution of this file, with or without modification,
+  are permitted in any medium without royalty provided the copyright
+  notice and this notice are preserved.
 * Hi, there!
 Welcome to the hithere wiki!
 ** About this
